@@ -1,0 +1,156 @@
+----
+FirstJoin:
+  Firework: true
+  Title:
+    TitleMessageEnabled: true
+    Title: '&9%player% &7Welcome To The Server'
+    SubTitle: '&7Hope You Will Enjoy Your Stay'
+  Message:
+    JoinMessageEnabled: true
+    JoinMessage: '&6Player &9%player% &7joined for the first time!'
+    QuitMessageEnabled: true
+    QuitMessage: '&8[&c-&8] &9%player% &7Left The Server'
+  Motd:
+    MotdMessageEnabled: true
+    Message:
+      - '&9-&7-&9-&7-&9-&7-&9-&7-&9-&7-&9-&7-&9-&7-&9-&7-&9-&7-&9-&7-&9-&7-&9-&7-&9-&7-&9-&7-&9-&7-&9-&7-&9-&7-'
+      - '&8[&a!&8] &7This Is Your First Time!'
+      - '&8[&a!&8] &7Welcome %player% To The Server'
+      - '&8[&a!&8] &7Do &8/Help &7To Get Help'
+      - '&9-&7-&9-&7-&9-&7-&9-&7-&9-&7-&9-&7-&9-&7-&9-&7-&9-&7-&9-&7-&9-&7-&9-&7-&9-&7-&9-&7-&9-&7-&9-&7-&9-&7-'
+  Commands:
+    CommandEnabled: true
+    CommandList:
+      - ''
+
+
+Join:
+  Firework: true
+  Title:
+    TitleMessageEnabled: true
+    Title: '&7Welcome Back &9%player%'
+    SubTitle: '&7Hope You Will Enjoy Your Stay'
+  Message:
+    JoinMessageEnabled: true
+    JoinMessage: '&8[&a+&8] &9%player% &7Joined The Server'
+    QuitMessageEnabled: true
+    QuitMessage: '&8[&c-&8] &9%player% &7Left The Server'
+  Motd:
+    MotdMessageEnabled: true
+    Message:
+      - '&9-&7-&9-&7-&9-&7-&9-&7-&9-&7-&9-&7-&9-&7-&9-&7-&9-&7-&9-&7-&9-&7-&9-&7-&9-&7-&9-&7-&9-&7-&9-&7-&9-&7-'
+      - '&8[&a!&8] &7Welcome Back %player% To The Server '
+      - '&8[&a!&8] &7Do &8/Help &7To Get Help'
+      - '&9-&7-&9-&7-&9-&7-&9-&7-&9-&7-&9-&7-&9-&7-&9-&7-&9-&7-&9-&7-&9-&7-&9-&7-&9-&7-&9-&7-&9-&7-&9-&7-&9-&7-'
+  Commands:
+    CommandEnabled: true
+    CommandList:
+      - ''
+
+Ranks:
+  JoinMessageEnabled: true
+  QuitMessageEnabled: true
+
+  Rank16:
+    JoinMessage: '&8[&4Owner&8] &a%player% &7Joined The Server'
+    JoinSound: 'none'
+    QuitMessage: '&8[&4Owner&8] &c%player% &7Left The Server'
+    QuitSound: 'none'
+
+  Rank15:
+    JoinMessage: '@'
+    JoinSound: 'none'
+    QuitMessage: '@'
+    QuitSound: 'none'
+
+  Rank14:
+    JoinMessage: '#'
+    JoinSound: 'none'
+    QuitMessage: '#'
+    QuitSound: 'none'
+
+  Rank13:
+    JoinMessage: '&'
+    JoinSound: 'none'
+    QuitMessage: '&'
+    QuitSound: 'none'
+
+  Rank12:
+    JoinMessage: '='
+    JoinSound: 'none'
+    QuitMessage: '='
+    QuitSound: 'none'
+
+  Rank11:
+    JoinMessage: '+'
+    JoinSound: 'none'
+    QuitMessage: '+'
+    QuitSound: 'none'
+
+  Rank10:
+    JoinMessage: '-'
+    JoinSound: 'none'
+    QuitMessage: '-'
+    QuitSound: 'none'
+
+  Rank9:
+    JoinMessage: '&8[&9H-Admin&8] &a%player% &7Joined The Server'
+    JoinSound: 'none'
+    QuitMessage: '&8[&9H-Admin&8] &c%player% &7Left The Server'
+    QuitSound: 'none'
+
+  Rank8:
+    JoinMessage: '&8[&5Admin&8] &a%player% &7Joined The Server'
+    JoinSound: 'none'
+    QuitMessage: '&8[&5Admin&8] &c%player% &7Left The Server'
+    QuitSound: 'none'
+
+  Rank7:
+    JoinMessage: '&8[&3H-Mod&8] &a%player% &7Joined The Server'
+    JoinSound: 'none'
+    QuitMessage: '&8[&3H-Mod&8] &c%player% &7Left The Server'
+    QuitSound: 'none'
+
+  Rank6:
+    JoinMessage: '&8[&cModerator&8] &a%player% &7Joined The Server'
+    JoinSound: 'none'
+    QuitMessage: '&8[&cModerator&8] &c%player% &7Left The Server'
+    QuitSound: 'none'
+
+  Rank5:
+    JoinMessage: '&8[&1Helper&8] &a%player% &7Joined The Server'
+    JoinSound: 'none'
+    QuitMessage: '&8[&1Helper&8] &c%player% &7Left The Server'
+    QuitSound: 'none'
+
+  Rank4:
+    JoinMessage: '&8[&eMVP+&8] &a%player% &7Joined The Server'
+    JoinSound: 'none'
+    QuitMessage: '&8[&eMVP+&8] &c%player% &7Left The Server'
+    QuitSound: 'none'
+
+  Rank3:
+    JoinMessage: '&8[&bMVP&8] &a%player% &7Joined The Server'
+    JoinSound: 'none'
+    QuitMessage: '&8[&bMVP&8] &c%player% &7Left The Server'
+    QuitSound: 'none'
+
+  Rank2:
+    JoinMessage: '&8[&cVIP+&8] &a%player% &7Joined The Server'
+    JoinSound: 'none'
+    QuitMessage: '&8[&cVIP+&8] &c%player% &7Left The Server'
+    QuitSound: 'none'
+
+  Rank1:
+    JoinMessage: '&8[&bVIP&8] &a%player% &7Joined The Server'
+    JoinSound: 'none'
+    QuitMessage: '&8[&bVIP&8] &c%player% &7Left The Server'
+    QuitSound: 'none'
+
+Authme:
+  Enable: false
+
+
+
+Total: 1
+----
