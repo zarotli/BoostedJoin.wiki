@@ -5,6 +5,7 @@ FirstJoin:
     TitleMessageEnabled: true
     Title: '&9%player% &7Welcome To The Server'
     SubTitle: '&7Hope You Will Enjoy Your Stay'
+    Duration: 40 //20 Ticks = 1 Second
   Message:
     JoinMessageEnabled: true
     JoinMessage: '&6Player &9%player% &7joined for the first time!'
@@ -30,6 +31,7 @@ Join:
     TitleMessageEnabled: true
     Title: '&7Welcome Back &9%player%'
     SubTitle: '&7Hope You Will Enjoy Your Stay'
+    Duration: 40 //20 Ticks = 1 Second
   Message:
     JoinMessageEnabled: true
     JoinMessage: '&8[&a+&8] &9%player% &7Joined The Server'
